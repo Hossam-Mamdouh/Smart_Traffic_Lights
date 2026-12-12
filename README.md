@@ -19,6 +19,8 @@ An Arduino Uno–based smart traffic light controller that combines **automatic 
 
 ## Wiring / Pinout
 
+![Smart Traffic Lights schematic](schematic/Smart_Traffic_Lights.jpg)
+
 | Signal | Arduino Pin |
 |---|---|
 | HC-06 TX → Arduino RX | D2 (via 2 kΩ voltage-divider leg) |
